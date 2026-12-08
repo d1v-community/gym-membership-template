@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -213,6 +223,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create plan, check-in, and renewal models",
       "Map successful checkout to active memberships",
       "Replace placeholder content with class, plan, and account views"
+    ]
+  },
+  "login": {
+    "eyebrow": "Member check-in",
+    "title": "Bring new and returning members into plans, classes, and habit-building fast.",
+    "description": "Sign in to manage membership access, upcoming sessions, and onboarding from one fitness account surface.",
+    "audience": "Gym members, coaches, and local fitness operators",
+    "emailLabel": "Membership email",
+    "emailPlaceholder": "member@gym.com",
+    "emailHint": "Use the email attached to your gym plan, class booking, or member account.",
+    "trustPoints": [
+      "Members can move from signup into schedules, coach updates, and renewals smoothly.",
+      "Plan access, attendance, and first-week onboarding stay tied to one account.",
+      "The same entry can support monthly memberships, premium coaching, and class packs."
     ]
   },
   "heroMetrics": [
