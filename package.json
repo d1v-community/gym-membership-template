@@ -18,7 +18,8 @@
     "db:migrate": "node scripts/migrate.mjs",
     "db:migrate:api": "node scripts/migrate_via_api.mjs",
     "db:seed": "node scripts/seed.mjs",
-    "db:seed:api": "node scripts/seed_via_api.mjs"
+    "db:seed:api": "node scripts/seed_via_api.mjs",
+    "build:cloudflare": "pnpm run build && node scripts/build-cloudflare.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.0.0",
